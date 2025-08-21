@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instrukcja – La Familia Verde</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">La Familia Verde</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Strona główna</a></li>
+        <li><a href="instructions.html">Instrukcja</a></li>
+        <li><a href="history.html">Historia</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section instructions-container">
+    <h2>Instrukcja gry</h2>
+    <!--
+      Podstrona instrukcji została rozbudowana o wewnętrzne zakładki.  Każdy
+      element listy w nawigacji poniżej prowadzi do odpowiadającej mu
+      sekcji w tej samej stronie.  Dzięki wykorzystaniu selektora
+      :target w arkuszu stylów tylko wybrana sekcja jest widoczna –
+      domyślnie wyświetla się pierwsza (Cel gry).  Pozostałe sekcje
+      ukrywają się do czasu, aż użytkownik kliknie odpowiedni odnośnik.
+    -->
+    <nav class="instructions-nav">
+      <ul>
+        <li><a href="#cel-gry">Cel gry</a></li>
+        <li><a href="#zawartosc-pudelka">Zawartość pudełka</a></li>
+        <li><a href="#przygotowanie">Przygotowanie do gry</a></li>
+        <li><a href="#przebieg-rundy">Przebieg rundy</a></li>
+        <li><a href="#budowa-rozwoj">Budowa i rozwój</a></li>
+        <li><a href="#walka-terytoria">Walka o terytoria</a></li>
+        <li><a href="#karty-ekonomia">Karty i ekonomia</a></li>
+        <li><a href="#talia-zdarzen">Talia zdarzeń losowych</a></li>
+        <li><a href="#doprecyzowania">Drobne doprecyzowania zasad</a></li>
+        <li><a href="#zakonczenie">Zakończenie gry</a></li>
+      </ul>
+    </nav>
+    <div class="instructions-content">
+      <!-- Cel gry -->
+      <section id="cel-gry">
+        <h3>Cel gry</h3>
+        <p>Aby wygrać w <strong>La&nbsp;Familia&nbsp;Verde</strong>, musisz jednocześnie spełnić trzy warunki:</p>
+        <ol>
+          <li>Zbuduj <strong>trzy Dzielnice Mafii</strong> – każda na innym terytorium.</li>
+          <li>Posiadaj co najmniej <strong>25 topków</strong> i <strong>20 haszyszu</strong>.</li>
+          <li>Kontroluj odpowiednią liczbę terytoriów w zależności od liczby graczy:
+            <ul>
+              <li>2 graczy: 3 terytoria</li>
+              <li>3 graczy: 5 terytoriów</li>
+              <li>4 graczy: 6 terytoriów</li>
+              <li>5 graczy: 7 terytoriów</li>
+              <li>6–7 graczy: 8 terytoriów</li>
+            </ul>
+          </li>
+        </ol>
+        <p>Gra kończy się natychmiast, gdy którykolwiek z graczy spełni wszystkie trzy powyższe warunki.</p>
+      </section>
+
+      <!-- Zawartość pudełka -->
+      <section id="zawartosc-pudelka">
+        <h3>Zawartość pudełka</h3>
+        <ul>
+          <li><strong>Plansza modularna</strong>: 14 sześciokątnych kafelków o przekątnej 20&nbsp;cm (od wierzchołka do wierzchołka), wykonanych z laminowanego kartonu premium (2&nbsp;mm).</li>
+          <li><strong>Żetony terytorialne</strong>: 70 sztuk (7 frakcji × 10), okrągłe o średnicy ok. 3&nbsp;cm, karton 2&nbsp;mm.</li>
+          <li><strong>Żetony monet</strong>: 180 sztuk (60 × 1, 60 × 5, 60 × 10) w rozmiarach 2&nbsp;/&nbsp;2,5&nbsp;/&nbsp;3&nbsp;cm, dwustronny druk.</li>
+          <li><strong>Żetony budynków</strong> (łącznie&nbsp;98):
+            <ul>
+              <li>21 × Fabryka (3 na gracza × 7 graczy)</li>
+              <li>21 × Plantacja (3 na gracza × 7 graczy)</li>
+              <li>35 × Baza&nbsp;Mafii (5 na gracza × 7 graczy)</li>
+              <li>21 × Dzielnica&nbsp;Mafii (3 na gracza × 7 graczy)</li>
+            </ul>
+            Okrągłe, około&nbsp;2,5&nbsp;cm, karton.</li>
+          <li><strong>Żetony surowców</strong> (Topki, Haszysz) – łącznie&nbsp;180&nbsp;sztuk:
+            <ul>
+              <li>Topki: 50 × 1; 20 × 5; 20 × 10</li>
+              <li>Haszysz: 50 × 1; 20 × 5; 20 × 10</li>
+            </ul>
+            Okrągłe, 1,5–2&nbsp;cm, karton.</li>
+          <li><strong>Karty</strong>:
+            <ul>
+              <li>Raperzy: 7 sztuk, format&nbsp;126&nbsp;×&nbsp;176 mm (tarot), jednostronny druk</li>
+              <li>Szefowie Mafii: 14 sztuk, format 63&nbsp;×&nbsp;88 mm lub 60&nbsp;×&nbsp;85 mm</li>
+              <li>Stonerzy: ok.&nbsp;20&nbsp;sztuk (format jak wyżej)</li>
+              <li>Zdarzenia losowe: 50 sztuk, format 63 × 88 mm</li>
+              <li>Mini „Bletki”: 70 sztuk, format 44 × 67 mm</li>
+            </ul>
+          </li>
+          <li><strong>Pionki</strong>:
+            <ul>
+              <li>Członkowie mafii: 140 sztuk, drewno w 7 kolorach (meeple)</li>
+              <li>Najemnicy: 35 sztuk, drewno, kolor szary</li>
+              <li>Szefowie&nbsp;Mafii: 14 sztuk, kartonowe z podstawką</li>
+              <li>Stonerzy: 20 sztuk, kartonowe z podstawką (domyślna liczba)</li>
+              <li>Pionki do licytacji: 7 sztuk (pionki/żetony)</li>
+            </ul>
+          </li>
+          <li><strong>Kości</strong>: 2 sztuki, 16&nbsp;mm, z wartościami 1–3 (każda wartość występuje dwukrotnie).</li>
+          <li><strong>Plansze zakupu</strong>: formaty A5 i A4, jednostronny druk.</li>
+          <li><strong>Instrukcja</strong>: 4–6 stron A4, składana, papier kredowy 130&nbsp;g.</li>
+          <li><strong>Pudełko</strong>: 30&nbsp;×&nbsp;30&nbsp;×&nbsp;7&nbsp;cm z wypraską.</li>
+        </ul>
+      </section>
+
+      <!-- Przygotowanie do gry -->
+      <section id="przygotowanie">
+        <h3>Przygotowanie do gry</h3>
+        <ol>
+          <li>Każdy gracz otrzymuje:
+            <ul>
+              <li>2 kafle planszy</li>
+              <li>3 pionki członków mafii</li>
+              <li>własne znaczniki</li>
+              <li>15 monet</li>
+              <li>1 Bazę&nbsp;Mafii</li>
+            </ul>
+          </li>
+          <li>Gracze, kolejno, dokładają swoje kafle, tworząc wspólną mapę.</li>
+          <li>Każdy gracz rozstawia 3 pionki mafii na dowolnych terytoriach (mogą stać razem).</li>
+          <li>Każdy stawia Bazę&nbsp;Mafii na jednym z zajmowanych przez siebie terytoriów.</li>
+          <li>Przygotuj talie: Raperzy (zakryta), Szefowie&nbsp;Mafii, Stonerzy, Zdarzenia&nbsp;losowe.</li>
+          <li>Zaczyna największy stoner (lub ostatni, kto palił zioło).</li>
+        </ol>
+      </section>
+
+      <!-- Przebieg rundy -->
+      <section id="przebieg-rundy">
+        <h3>Przebieg rundy</h3>
+        <p>Każda runda składa się z pięciu następujących faz:</p>
+        <ol>
+          <li><strong>Licytacja Raperów</strong>
+            <p>Odkryj tyle kart Raperów, ilu jest graczy. Gracze licytują, ustawiając pionki licytacyjne przy wybranych kartach. Można przelicytować przeciwnika (przeciwnik musi zmienić kartę). Nie można przelicytować samego siebie (wyjątek: powrót po wcześniejszym zbiciu). Podczas płacenia można odrzucić dowolną liczbę bletek – każda obniża koszt licytacji o 1 monetę. Jeśli nie stać Cię na bieżącą ofertę, pasujesz w tej rundzie licytacji.</p>
+          </li>
+          <li><strong>Karty Zdarzeń Losowych</strong>
+            <p>Każdy gracz dobiera 1 kartę, czyta ją na głos i natychmiast rozpatruje (chyba że karta stanowi inaczej).</p>
+          </li>
+          <li><strong>Dochód z budynków</strong>
+            <ul>
+              <li>Baza&nbsp;Mafii: +1 moneta</li>
+              <li>Plantacja: +1&nbsp;/&nbsp;+2 topki (w zależności od poziomu)</li>
+              <li>Fabryka: +1&nbsp;/&nbsp;+2 haszysz (w zależności od poziomu)</li>
+              <li>Dzielnica&nbsp;Mafii: +2 monety, +2 topki, +2 haszysz</li>
+            </ul>
+          </li>
+          <li><strong>Akcje graczy (według Raperów)</strong>
+            <p>Kolejność akcji odpowiada rozstrzygniętej licytacji. Każdy Raper zapewnia unikalne akcje:</p>
+            <h4>Raper&nbsp;1</h4>
+            <ul>
+              <li>Spójrz na górną kartę Stonera i jednorazowo użyj jego umiejętności.</li>
+              <li>+2 monety.</li>
+              <li>Uwaga: jeśli umiejętność Stonera nie może być użyta teraz, przechowaj kartę i użyj natychmiast, gdy będzie to możliwe (chyba że karta stanowi inaczej).</li>
+            </ul>
+            <h4>Raper&nbsp;2</h4>
+            <ul>
+              <li>Rekrutacja Szefa&nbsp;Mafii.</li>
+              <li>Rekrutacja najemników: 1. najemnik – 2 monety; 2. – +3 (łącznie&nbsp;5); 3. – +5 (łącznie&nbsp;10); 4. – +7 (łącznie&nbsp;17).</li>
+              <li>Limit najemników: maksymalnie 4 aktywnych równocześnie. Najemnicy nie wymagają utrzymania; pozostają, dopóki nie zginą w walce.</li>
+            </ul>
+            <h4>Raper&nbsp;3</h4>
+            <ul>
+              <li>Budowa Plantacji (koszt&nbsp;4 monety) lub jej ulepszenie (6 monet).</li>
+              <li>Sprzedaż topków: za każdy sprzedany topek otrzymujesz +1 monetę premii ponad standardową cenę.</li>
+            </ul>
+            <h4>Raper&nbsp;4</h4>
+            <ul>
+              <li>Otrzymujesz 1 kartę bletki za darmo.</li>
+              <li>Kolejne bletki w tej turze kosztują o 4 monety więcej niż poprzednia (2‑ga – 4 monety, 3‑cia – 8 monet itd.).</li>
+              <li>Limit zakupów: maksymalnie 4 bletki w jednej turze.</li>
+              <li>Limit na ręce: 10 bletek.</li>
+              <li>Rekrutacja Stonera: koszt rekrutacji 6 monet. Utrzymanie: na końcu każdej rundy 1 bletka (lub 2 monety zamiast bletki). Limit: maksymalnie 1 aktywny Stoner na gracza. Brak opłaty → odrzuć kartę Stonera.</li>
+            </ul>
+            <h4>Raper&nbsp;5</h4>
+            <ul>
+              <li>Budowa Bazy&nbsp;Mafii (3 monety) lub jej ulepszenie (5 monet).</li>
+              <li>Ruch wszystkimi członkami mafii.</li>
+              <li>Koszt przekroczenia granicy: 1 moneta za każdego członka za każdą przekroczoną granicę. Przykład: 3 pionki przez 2 granice = 6 monet.</li>
+            </ul>
+            <h4>Raper&nbsp;6</h4>
+            <ul>
+              <li>Rekrutacja członków mafii: 1. pionek – za darmo; 2. – 2 monety; 3. – 3 monety; 4. – 4 monety.</li>
+              <li>Ruch maksymalnie 4 pionkami o 1 granicę za darmo (łącznie). Jeżeli poruszasz tylko jednym pionkiem, darmowy ruch dotyczy tylko jego.</li>
+            </ul>
+            <h4>Raper&nbsp;7</h4>
+            <ul>
+              <li>Budowa Fabryki (8 monet) lub jej ulepszenie (8 monet).</li>
+              <li>Premia do sprzedaży haszyszu: +1 moneta za każdy sprzedany haszysz (w tej turze).</li>
+              <li>Ruch maksymalnie 4 pionkami; koszt granicy: 2 monety za każdego pionka za każdą przekroczoną granicę.</li>
+            </ul>
+          </li>
+          <li><strong>Zmiana kolejności graczy</strong>
+            <p>Pierwszy gracz idzie na koniec kolejki. Pozostali przesuwają się w górę o jedno miejsce.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Budowa i rozwój -->
+      <section id="budowa-rozwoj">
+        <h3>Budowa i rozwój</h3>
+        <p>Możesz budować tylko wtedy, gdy w danej turze masz przychylność Rapera, który to umożliwia (wyjątkiem jest Dzielnica&nbsp;Mafii – patrz niżej).</p>
+        <h4>Baza&nbsp;Mafii</h4>
+        <ul>
+          <li>Koszt budowy: 3 monety</li>
+          <li>Koszt ulepszenia: 5 monet</li>
+          <li>Dochód: +1 moneta</li>
+          <li>Obrona: +1 / +2 (w zależności od poziomu)</li>
+        </ul>
+        <h4>Plantacja</h4>
+        <ul>
+          <li>Koszt budowy: 4 monety</li>
+          <li>Koszt ulepszenia: 6 monet</li>
+          <li>Dochód: +1 / +2 topki</li>
+          <li>Limit: 3 na gracza</li>
+        </ul>
+        <h4>Fabryka</h4>
+        <ul>
+          <li>Koszt budowy: 8 monet</li>
+          <li>Koszt ulepszenia: 8 monet</li>
+          <li>Dochód: +1 / +2 haszysz</li>
+          <li>Limit: 3 na gracza</li>
+        </ul>
+        <h4>Dzielnica&nbsp;Mafii</h4>
+        <ul>
+          <li>Wymagania budowy: wyburz 1 ulepszoną Bazę, 1 ulepszoną Plantację i 1 ulepszoną Fabrykę (mogą stać na różnych terytoriach).</li>
+          <li>Koszt budowy: 20 monet</li>
+          <li>Dochód: +2 monety, +2 topki, +2 haszysz</li>
+          <li>Obrona: +2</li>
+          <li>Limit: maksymalnie 1 na terytorium, 3 na gracza</li>
+        </ul>
+        <p><em>Uwaga:</em> Dzielnicę Mafii możesz wybudować od razu, gdy spełniasz warunki – nie wymaga przychylności Rapera.</p>
+      </section>
+
+      <!-- Walka o terytoria -->
+      <section id="walka-terytoria">
+        <h3>Walka o terytoria</h3>
+        <p>Starcia o terytoria przebiegają w kilku krokach:</p>
+        <ol>
+          <li><strong>Puste terytorium</strong> – zajmujesz natychmiast, jeśli na nie wejdziesz.</li>
+          <li><strong>Zajęte terytorium</strong> – porównajcie Siłę stron:
+            <ul>
+              <li>Członek mafii / najemnik = 1</li>
+              <li>Szef&nbsp;Mafii = 2 (chyba że karta mówi inaczej)</li>
+              <li>Stoner = tyle, ile pokazuje jego karta</li>
+              <li>Budynki = zgodnie z wartością Obrony na żetonach/kartach</li>
+            </ul>
+          </li>
+          <li>Obie strony rzucają 1 kością d3 i dodają wynik do swojej Siły.</li>
+          <li>Przegrany traci 1 pionek (wybór właściciela) i – jeśli konflikt trwa – rozpoczyna się kolejna runda starcia.</li>
+          <li>Gdy jedna ze stron zostanie wybita, zwycięzca przejmuje terytorium i znajdujące się na nim budynki.</li>
+        </ol>
+      </section>
+
+      <!-- Karty i ekonomia -->
+      <section id="karty-ekonomia">
+        <h3>Karty i ekonomia</h3>
+        <p>Karty zdarzeń losowych modyfikują rozgrywkę (naloty, premie, pułapki itd.).</p>
+        <p><strong>Bletki</strong> – zasady:</p>
+        <ul>
+          <li><strong>Licytacja:</strong> podczas płacenia możesz odrzucić dowolną liczbę bletek; każda obniża koszt o 1 monetę.</li>
+          <li><strong>Utrzymanie Raperów:</strong> na końcu rundy zapłać 1 bletkę za każdego posiadanego Rapera; brak opłaty → odrzuć kartę Rapera.</li>
+          <li><strong>Limit na ręce:</strong> 10 bletek.</li>
+        </ul>
+        <p><strong>Topki</strong> – produkowane przez Plantacje; wartość bazowa: 1 topek = 1 moneta.</p>
+        <p><strong>Haszysz</strong> – produkowany przez Fabryki; wartość bazowa: 1 haszysz = 2 monety.</p>
+      </section>
+
+      <!-- Talia zdarzeń losowych -->
+      <section id="talia-zdarzen">
+        <h3>Talia zdarzeń losowych</h3>
+        <p>Talia składa się z 50 kart: 25 pozytywnych i 25 negatywnych. Każde zdarzenie wpływa na rozgrywkę na swój sposób.</p>
+        <h4>Pozytywne zdarzenia</h4>
+        <ol>
+          <li>Cichy transport – zyskujesz 3 topki.</li>
+          <li>Nieoczekiwany dar – otrzymujesz 2 haszysze od „nieznanego sponsora”.</li>
+          <li>Promocja na czarnym rynku – w tej turze sprzedajesz topki i haszysz o +1 monetę drożej sztuka.</li>
+          <li>Ulica ci sprzyja – możesz poruszyć się o 1 pole bez opłaty maks. 4 członkami (łącznie).</li>
+          <li>Lojalny klient – zyskujesz 5 monet.</li>
+          <li>Cichy układ z policją – ignorujesz najbliższe negatywne zdarzenie z kart (także narzucone przez innego gracza).</li>
+          <li>Wschodzący talent – dobierasz darmowego członka mafii.</li>
+          <li>Lokalna legalizacja – Twoje plantacje produkują +1 topek w tej turze.</li>
+          <li>Złoty buch – jednorazowo zamień swojego Rapera z dowolnym graczem zaraz po licytacji; każdy płaci koszt za swojego wylicytowanego Rapera.</li>
+          <li>Przejęcie opłaty – wybierz gracza: jeśli ma Stonera, w tej turze nie może go opłacić i musi go odrzucić po turze; jeśli nie ma Stonera, przez 2 najbliższe tury nie może go rekrutować.</li>
+          <li>Przychylność Rapera – w tej turze płacisz o 2 monety mniej za licytację.</li>
+          <li>Darmowy diler – plantacja lub fabryka może zostać zbudowana o połowę taniej (zaokrąglij w dół).</li>
+          <li>Pomoc społeczna – otrzymujesz 4 monety.</li>
+          <li>Hip-hopowa fundacja – dobierz 1 kartę bletek.</li>
+          <li>Bezpieczne przejście – możesz przenieść 1 oddział bez kosztów.</li>
+          <li>Zaskórniaki – znajdujesz 3 monety.</li>
+          <li>Stary kontener – dobierasz 1 losowy towar (topki lub haszysz).</li>
+          <li>Odnowienie budynku – jedna Twoja Plantacja/Fabryka zostaje ulepszona za darmo.</li>
+          <li>Podziemny festiwal – wszystkie Twoje budynki w tej turze działają jak ulepszone.</li>
+          <li>Ściągasz haracz – otrzymujesz po 2 monety od każdego gracza.</li>
+          <li>Przekupiony dostawca – możesz wymienić do 10 topków na haszysz w kursie 2&nbsp;topki → 1&nbsp;haszysz.</li>
+          <li>Stoner bez kosztu – jeśli posiadasz Stonera, w tej rundzie pomijasz koszt jego utrzymania.</li>
+          <li>Stara znajoma – dobierz 2 dodatkowe karty zdarzeń losowych, wybierz 1 do natychmiastowego użycia; jeśli to kara, możesz przekazać ją innemu graczowi.</li>
+          <li>Chwila oddechu – do końca tej tury nikt nie może Cię atakować (chyba że sam zaatakujesz pierwszy).</li>
+          <li>Zielona fala – otrzymujesz +1 monetę za każdy swój budynek.</li>
+        </ol>
+        <h4>Negatywne zdarzenia</h4>
+        <ol>
+          <li>Nalot policji – rzuć 2× d3 i zsumuj: wyniki 2–4: tracisz połowę towarów (zaokrąglij w dół); 5–6: nic się nie dzieje.</li>
+          <li>Zdrada członka mafii – tracisz 1 członka mafii.</li>
+          <li>Spalony transport – w tej turze nie otrzymujesz surowców z produkcji.</li>
+          <li>Szantaż – oddajesz 3 monety wybranemu przeciwnikowi.</li>
+          <li>Podwyżka cen licytacji – do końca tury wszystkie licytacje kosztują +2 monety więcej.</li>
+          <li>Awaria fabryki – jedna Twoja Fabryka nie produkuje w tej turze.</li>
+          <li>Czarna lista – w tej turze nie możesz sprzedawać towarów.</li>
+          <li>Wielki skok policji – przeciwnik wybiera i niszczy 1 Twój budynek (nie można zniszczyć Dzielnicy Mafii).</li>
+          <li>Ostre cięcia – w tej turze nie możesz budować ani ulepszać budynków.</li>
+          <li>Zgubiony towar – odrzuć 1 kartę bletek lub 5 topków (wybierz jedną opcję).</li>
+          <li>Zepsute bongo – koszt rekrutacji/utrzymania Stonerów w tej turze jest podwójny.</li>
+          <li>Zajęcie dzielnicy – wspólnie z innymi graczami wybierzcie 1 Twoje terytorium: do końca tury nie otrzymujesz z niego zasobów ani monet i nie możesz na nie wejść ani z niego wyjść.</li>
+          <li>Służby przeciw Tobie – koszt ruchu wzrasta o +1 monetę (na pionek na granicę) do końca tury.</li>
+          <li>Zatrzymany przez psy – w tej turze nie możesz rekrutować (członków mafii, najemników, szefów, Stonerów).</li>
+          <li>Przypadkowy pożar – zniszcz 1 Plantację (chyba że odrzucisz 3 bletki, aby temu zapobiec).</li>
+          <li>Wtyczka w ekipie – odrzuć 1 członka mafii.</li>
+          <li>Przegrana w kasynie – tracisz połowę swoich monet (zaokrąglij w dół).</li>
+          <li>Przeciek – do końca tury sprzedajesz towar o 1 monetę taniej (sztuka).</li>
+          <li>Sfałszowana dostawa – otrzymujesz tylko połowę surowców z produkcji (zaokrąglij w dół).</li>
+          <li>Wzmożona kontrola – w tej turze nie bierzesz udziału w licytacji; otrzymasz pozostałego Rapera po rozstrzygnięciu licytacji przez innych.</li>
+          <li>Kasa poszła z dymem – tracisz 3 monety.</li>
+          <li>Pechowy rzut – rzuć 2× d3: 2–3: tracisz wszystkie surowce; 4–6: nic się nie dzieje.</li>
+          <li>Skład okupowany – w tej turze nie możesz sprzedawać haszyszu.</li>
+          <li>Załamanie rynku – do końca tury ceny sprzedaży są o połowę niższe (np. 2 topki = 1 moneta).</li>
+          <li>Ciśnienie z góry – zapłać 5 monet albo zniszcz 1 budynek (z wyjątkiem Dzielnicy Mafii).</li>
+        </ol>
+      </section>
+
+      <!-- Drobne doprecyzowania zasad -->
+      <section id="doprecyzowania">
+        <h3>Drobne doprecyzowania zasad</h3>
+        <ul>
+          <li><strong>Ruch i koszty:</strong> jeśli efekt pozwala poruszyć „maks.&nbsp;4 pionkami o 1 granicę za darmo”, oznacza to łącznie 4 pojedyncze ruchy (np. 1 pionek o 4 granice nie jest dozwolony).</li>
+          <li><strong>Zaokrąglanie:</strong> wszystkie ułamki (przy połowach produkcji/kosztów) zaokrąglaj w dół.</li>
+          <li><strong>Kolejność rozpatrywania w fazie:</strong> najpierw karty, potem produkcja/dochód, następnie ruchy i sprzedaż (chyba że karta stanowi inaczej).</li>
+          <li><strong>Najemnicy:</strong> liczą się jak Członek mafii (Siła = 1); nie korzystają z darmowych rekrutacji Rapera 6.</li>
+          <li><strong>Szefowie&nbsp;Mafii:</strong> Siła = 2, chyba że karta Szefa stanowi inaczej.</li>
+        </ul>
+      </section>
+
+      <!-- Zakończenie gry -->
+      <section id="zakonczenie">
+        <h3>Zakończenie gry</h3>
+        <p>Gra kończy się natychmiast, gdy gracz jednocześnie spełni trzy warunki zwycięstwa wymienione w sekcji „Cel gry”.</p>
+        <p>Jeśli więcej niż jeden gracz spełni warunki w tej samej fazie, wygrywa ten z większą liczbą kontrolowanych terytoriów. Jeżeli nadal jest remis, zwycięża gracz z większą łączną liczbą surowców (topki + haszysz). Jeśli wciąż remis – następuje dzielone zwycięstwo.</p>
+      </section>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 La Familia Verde. Wszystkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>
